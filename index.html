@@ -128,6 +128,14 @@
   .stop h3{font-size:26px; margin-bottom:12px; line-height:1.15;}
   .stop p{font-size:16px; color:var(--gray); margin:0; line-height:1.6;}
 
+
+  /* TIMELINE */
+  .stop{border-bottom:none; border-left:2px solid var(--gray-light); padding:28px 0 28px 32px; position:relative;}
+  .stop::before{content:''; position:absolute; left:-8px; top:34px; width:14px; height:14px; border-radius:50%; background:var(--bg-alt); border:3px solid currentColor;}
+  .stop.c-coral{color:var(--coral);} .stop.c-amber{color:var(--amber);} .stop.c-teal{color:var(--teal);} .stop.c-violet{color:var(--violet);} .stop.c-blue{color:var(--blue);}
+  .stop h3{color:var(--ink);}
+  .stop:first-child{padding-top:8px;} .stop:first-child::before{top:14px;}
+
   /* PROJECTS */
   .projects-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:20px;}
   .project-card{
